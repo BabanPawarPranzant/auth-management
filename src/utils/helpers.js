@@ -1,3 +1,4 @@
+//src/utils/helpers.js
 import nodemailer from "nodemailer";
 
 export const sendEmailOTP = async (email, subject) => {
